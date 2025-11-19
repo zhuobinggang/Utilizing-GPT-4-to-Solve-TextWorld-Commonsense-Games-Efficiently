@@ -16,3 +16,11 @@ def run_example():
     caller.step('put wet white jumper on clothesline')
     # NOTE: repeat the above two lines until the game ends 
 ```
+
+## Package Version
+
+
+```
+textworld 1.6.1
+openai 1.19.0
+```
